@@ -20,12 +20,28 @@ body{
 #tasbeeh{
     color: rgb(23, 74, 23);
 }
+#count{
+    background-color: rgb(23, 74, 23);
+    color: white;
+    width: 70px;
+    text-align: center;
+    border-radius: 24px;
+}
+
 h1{
     font-size: 40px;
+}
+#btns{
+    display: flex;
+    justify-content: space-around;
+    margin: 10px;
 }
 button{
     width: 150px;
     height: 50px;
     font-size: 40px;
-    margin: px;
-}
+    margin: 10px;
+    border: 1px solid white;
+    color: rgb(23, 74, 23);
+    border-radius: 10px;
+} 

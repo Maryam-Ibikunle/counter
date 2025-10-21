@@ -14,7 +14,7 @@ function onClick(){
 }
 reset.addEventListener('click', ()=>{
     audio.play()
-    count.innerText = `${String(total).padStart(2, "0")}`
+    count.innerText = `00`
     total = 0  
     start.innerText = "START"
 })
